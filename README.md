@@ -2,12 +2,26 @@
   <h1><img src="docs/images/app-logo.png" width="56" height="56" alt="剧小闪白底圆角 Logo" />&nbsp; 剧小闪</h1>
   <p>把碎片时光，交给好故事</p>
   <p>Android · Windows ｜ 清透玻璃 · 弹幕陪伴 · 进度续播</p>
-  <p><a href="https://github.com/ningyou8023/juxiaoshan/releases/latest">查看 Android / Windows 安装包</a></p>
+  <p>
+    <a href="#下载与更新"><img src="https://img.shields.io/badge/Android-7.0%2B-44F1D8?style=flat-square&amp;labelColor=007D79&amp;logo=android&amp;logoColor=white" alt="Android 7.0+" /></a>
+    <a href="#下载与更新"><img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-44F1D8?style=flat-square&amp;labelColor=007D79" alt="Windows 10 | 11 x64" /></a>
+    <a href="https://github.com/ningyou8023/juxiaoshan/releases/latest"><img src="https://img.shields.io/github/v/release/ningyou8023/juxiaoshan?style=flat-square&amp;labelColor=007D79&amp;color=44F1D8" alt="最新版本" /></a>
+    <a href="https://t.me/+UNXyHtrQtZtjMjc1"><img src="https://img.shields.io/badge/Telegram-ningyou-FA9E65?style=flat-square&amp;labelColor=007D79&amp;logo=telegram&amp;logoColor=white" alt="Telegram：ningyou" /></a>
+  </p>
+  <p>
+    <a href="https://github.com/ningyou8023/juxiaoshan/releases/tag/v1.0.1"><img src="https://img.shields.io/github/downloads/ningyou8023/juxiaoshan/v1.0.1/juxiaoshan_1.0.1.apk?displayAssetName=false&amp;label=Android%20v1.0.1%20downloads&amp;style=flat-square&amp;labelColor=007D79&amp;color=44F1D8" alt="Android v1.0.1 下载量" /></a>
+    <a href="https://github.com/ningyou8023/juxiaoshan/releases/tag/v1.0.1"><img src="https://img.shields.io/github/downloads/ningyou8023/juxiaoshan/v1.0.1/juxiaoshan-Windows-1.0.1-Setup-x64.exe?displayAssetName=false&amp;label=Windows%20v1.0.1%20downloads&amp;style=flat-square&amp;labelColor=007D79&amp;color=44F1D8" alt="Windows v1.0.1 下载量" /></a>
+  </p>
+  <p>
+    <a href="https://github.com/ningyou8023/juxiaoshan/releases/latest">下载安装包</a> ·
+    <a href="#界面预览">界面预览</a> ·
+    <a href="#反馈与交流">反馈与交流</a>
+  </p>
 </div>
 
-剧小闪是一款为碎片时光打造的短剧应用。发现喜欢的故事，跟着弹幕一起入戏，随手收藏，下次从熟悉的地方继续看。
+用剧小闪看短剧、读小说和漫画，也可以听书。喜欢的作品可以收藏，下次打开时从上次的进度继续。
 
-当前版本 **1.0.1**，构建号 **101**，提供 **Android 与 Windows 双端安装包**。手机上随手看，电脑上用大屏追剧，熟悉的找剧、收藏、预约、下载与播放体验，在两种设备上都能找到。
+**版本 1.0.1 · 构建号 101**
 
 | 平台 | 系统要求 | 安装形式 |
 | --- | --- | --- |
@@ -20,8 +34,6 @@
 
 ## 1.0.1 更新亮点
 
-汇总2026年11月27日新增下载至12月5日的改进：
-
 - **整剧下载、离线观看**：按当前季选择画质，支持整剧／单集暂停、继续、重试，支持整剧删除，缺档时采用该集可下载的最高画质；Android后台任务和Windows最小化下载已接入，清理缓存保留离线视频。
 - **时间管理**：智能／自定义休息与睡眠提醒，滚轮设置，只提醒不强制打断；兼容小窗和应用遥控中的投屏计时。
 - **流量提示与弱网兜底**：非WiFi仅顶部提醒，Android可选弱WiFi时使用移动网络，默认关闭，并非双网带宽叠加。
@@ -29,8 +41,7 @@
 - **搜索与新剧**：结果按视口自动补页，兼容合集与预约；近期新剧涵盖近七日，修复各已有角标入口的“今日上新”。
 - **预约与追剧**：修复旧预约上线状态和历史删除联动，顶部标题、页签与筛选固定，仅三列内容滚动；上线横幅提供“立即观看”并在五秒后消失，预约页签更简洁。
 - **资料与连载**：联网刷新剧名、封面及集数，多页面统一显示“更新至N集／全N集”，保留观看进度。
-- **交互细节**：统一清透胶囊与滚动回弹，底部导航200毫秒长按、只放大一次；Windows移除悬停文字提示，完善表情与许可展示。
-
+- **交互细节**：统一按钮样式和滚动回弹效果，长按底部导航只放大一次；Windows 移除悬停文字提示。
 - **更新与公告**：七个镜像节点并发竞速，自动使用最快有效响应，失败节点自动跳过。
 
 完整改动和安装包请查看对应的 [1.0.1 Release](https://github.com/ningyou8023/juxiaoshan/releases/tag/v1.0.1)，以实际发布的附件为准。
@@ -99,9 +110,7 @@ Windows 的画面亮度只影响当前播放画面，音量只影响剧小闪。
 
 ### Android
 
-以下截图来自电脑上的 Android 14 模拟器，运行剧小闪 **1.0.0** 正式版，统一为 **1080 × 2400** 竖屏。剧场、筛选、排行榜、新剧和详情展示浅色外观，个人页展示深色外观，内容均为实际运行加载。
-
-以下保留1.0.0历史截图，不冒充1.0.1新版截图；新增功能与当前布局以本次版本说明和实际应用为准。
+截图来自 Android 14 模拟器上的剧小闪 **1.0.0** 正式版（1080 × 2400）。当前版本的布局和功能可能有所不同。
 
 | 剧场 | 分类筛选 | 排行榜 |
 | :---: | :---: | :---: |
@@ -139,8 +148,6 @@ Windows 新安装默认位于 `C:\Program Files\Juxiaoshan`；更新时先退出
 
 应用启动后会检查更新，也可以在 **我的 → 关于小闪 → 检查更新** 中手动查看。发现新版本时，会居中展示更新说明，选择“立即更新”前往下载，或选择“忽略更新”，在接下来的 **24 小时内** 暂停同一更新的自动提醒。满 24 小时后，下次启动应用会再次提示；手动检查仍可随时查看并更新，其他新版本也会正常提醒。
 
-本仓库用于剧小闪的应用介绍、界面展示与版本发布。
-
 Android 与 Windows 均支持应用公告：链接、彩色文字、字号与加粗，多条公告按顺序居中展示；正文可独立滚动，选择“关闭”结束本次展示，选择“今日不再弹出”可在当天隐藏当前公告。启动时按更新、公告、预约上线提醒的顺序展示，方便逐项查看。
 
 **我的 → 清理缓存** 可查看本机存储空间、剧小闪占用及可清理的缓存。一键清理会移除封面缓存和闲置的视频临时文件，下载视频、收藏、预约、观看进度与设置会继续保留。
@@ -154,6 +161,15 @@ Android 与 Windows 均支持应用公告：链接、彩色文字、字号与加
 Android通过独立下载通知支持后台任务，Windows最小化继续下载；关闭应用后停止，重新启动应用后需手动继续未完成任务。后台任务仍受系统省电、进程回收和时限影响。下载会消耗网络流量和本机存储，请按自己的网络条件操作。断点续传需要服务器支持且文件身份一致；不具备可靠续传条件时从头下载，不拼接不同文件。
 
 当前支持未受保护、音视频合一的单文件 MP4；受保护片源、HLS／DASH、独立音轨和需要专门封装适配的片源会显示具体原因，不把不完整文件标为可离线观看。各集优先所选画质，缺档时采用该集可下载的最高画质，并显示实际保存画质；既有已完成文件保留。下载仅保存在本机应用目录，暂未提供导出、分享或跨设备同步；请仅对自己具有本地保存权利的内容使用。
+
+## 反馈与交流
+
+欢迎加入 [Telegram 群](https://t.me/+UNXyHtrQtZtjMjc1)，反馈问题、提出建议或交流使用心得。也可以在 [GitHub Issues](https://github.com/ningyou8023/juxiaoshan/issues) 查看和提交问题。
+
+- **报告故障**：请写明设备型号、系统版本、剧小闪版本、复现步骤、预期结果和实际结果。
+- **提出建议**：请说明你想在哪个页面完成什么操作，哪一步不方便。
+
+如需附上截图或日志，请先遮盖个人信息、访问令牌和临时播放地址。
 
 ## 免责声明
 
