@@ -31,12 +31,7 @@
         },
         {
           "spans": [
-            { "text": "查看应用介绍与版本发布", "url": "https://github.com/ningyou8023/juxiaoshan", "bold": true, "underline": true }
-          ]
-        },
-        {
-          "spans": [
-            { "text": "加入官方群进行反馈", "url": "https://qm.qq.com/q/4nu4skoYEM", "bold": true, "underline": true }
+            { "text": "加入Telegram 群 不迷路", "url": "https://t.me/+UNXyHtrQtZtjMjc1", "bold": true, "underline": true }
           ]
         }
       ]
