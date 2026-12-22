@@ -1,19 +1,24 @@
 <div align="center">
   <h1><img src="docs/images/app-logo.png" width="56" height="56" alt="剧小闪白底圆角 Logo" />&nbsp; 剧小闪</h1>
   <p>把碎片时光，交给好故事</p>
-  <p>Android · Windows ｜ 清透玻璃 · 弹幕陪伴 · 进度续播</p>
+  <p>Android · Windows · iOS · macOS ｜ 清透玻璃 · 弹幕陪伴 · 进度续播</p>
   <p>
     <a href="#下载与更新"><img src="https://img.shields.io/badge/Android-7.0%2B-44F1D8?style=flat-square&amp;labelColor=007D79&amp;logo=android&amp;logoColor=white" alt="Android 7.0+" /></a>
     <a href="#下载与更新"><img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-44F1D8?style=flat-square&amp;labelColor=007D79" alt="Windows 10 | 11 x64" /></a>
-    <a href="https://github.com/ningyou8023/juxiaoshan/releases/latest"><img src="https://img.shields.io/github/v/release/ningyou8023/juxiaoshan?style=flat-square&amp;labelColor=007D79&amp;color=44F1D8" alt="最新版本" /></a>
+    <a href="#下载与更新"><img src="https://img.shields.io/badge/iOS-15.0%2B-44F1D8?style=flat-square&amp;labelColor=007D79&amp;logo=apple&amp;logoColor=white" alt="iOS 15.0+" /></a>
+    <a href="#下载与更新"><img src="https://img.shields.io/badge/macOS-12.0%2B-44F1D8?style=flat-square&amp;labelColor=007D79&amp;logo=apple&amp;logoColor=white" alt="macOS 12.0+，需支持 Metal" /></a>
+  </p>
+  <p>
     <a href="https://t.me/+UNXyHtrQtZtjMjc1"><img src="https://img.shields.io/badge/Telegram-ningyou-FA9E65?style=flat-square&amp;labelColor=007D79&amp;logo=telegram&amp;logoColor=white" alt="Telegram：ningyou" /></a>
   </p>
   <p>
-    <a href="https://github.com/ningyou8023/juxiaoshan/releases/tag/v1.0.1"><img src="https://img.shields.io/github/downloads/ningyou8023/juxiaoshan/v1.0.1/juxiaoshan_1.0.1.apk?displayAssetName=false&amp;label=Android%20v1.0.1%20downloads&amp;style=flat-square&amp;labelColor=007D79&amp;color=44F1D8" alt="Android v1.0.1 下载量" /></a>
-    <a href="https://github.com/ningyou8023/juxiaoshan/releases/tag/v1.0.1"><img src="https://img.shields.io/github/downloads/ningyou8023/juxiaoshan/v1.0.1/juxiaoshan-Windows-1.0.1-Setup-x64.exe?displayAssetName=false&amp;label=Windows%20v1.0.1%20downloads&amp;style=flat-square&amp;labelColor=007D79&amp;color=44F1D8" alt="Windows v1.0.1 下载量" /></a>
+    <a href="https://gh-proxy.org/https://github.com/ningyou8023/juxiaoshan/releases/download/v1.0.2/juxiaoshan-1.0.2.apk"><img src="https://img.shields.io/github/downloads/ningyou8023/juxiaoshan/v1.0.2/juxiaoshan-1.0.2.apk?displayAssetName=false&amp;label=Android%20v1.0.2%20%E4%B8%8B%E8%BD%BD%E9%87%8F&amp;style=flat-square&amp;labelColor=007D79&amp;color=44F1D8" alt="Android v1.0.2 下载量" /></a>
+    <a href="https://gh-proxy.org/https://github.com/ningyou8023/juxiaoshan/releases/download/v1.0.2/juxiaoshan-Windows-1.0.2-Setup-x64.exe"><img src="https://img.shields.io/github/downloads/ningyou8023/juxiaoshan/v1.0.2/juxiaoshan-Windows-1.0.2-Setup-x64.exe?displayAssetName=false&amp;label=Windows%20v1.0.2%20%E4%B8%8B%E8%BD%BD%E9%87%8F&amp;style=flat-square&amp;labelColor=007D79&amp;color=44F1D8" alt="Windows v1.0.2 下载量" /></a>
+    <a href="https://gh-proxy.org/https://github.com/ningyou8023/juxiaoshan/releases/download/v1.0.2/juxiaoshan-iOS-1.0.2.ipa"><img src="https://img.shields.io/github/downloads/ningyou8023/juxiaoshan/v1.0.2/juxiaoshan-iOS-1.0.2.ipa?displayAssetName=false&amp;label=iOS%20v1.0.2%20%E4%B8%8B%E8%BD%BD%E9%87%8F&amp;style=flat-square&amp;labelColor=007D79&amp;color=44F1D8" alt="iOS v1.0.2 下载量" /></a>
+    <a href="https://gh-proxy.org/https://github.com/ningyou8023/juxiaoshan/releases/download/v1.0.2/juxiaoshan-macOS-1.0.2.dmg"><img src="https://img.shields.io/github/downloads/ningyou8023/juxiaoshan/v1.0.2/juxiaoshan-macOS-1.0.2.dmg?displayAssetName=false&amp;label=macOS%20v1.0.2%20%E4%B8%8B%E8%BD%BD%E9%87%8F&amp;style=flat-square&amp;labelColor=007D79&amp;color=44F1D8" alt="macOS v1.0.2 下载量" /></a>
   </p>
   <p>
-    <a href="https://github.com/ningyou8023/juxiaoshan/releases/latest">下载安装包</a> ·
+    <a href="#下载与更新">下载与更新</a> ·
     <a href="#界面预览">界面预览</a> ·
     <a href="#反馈与交流">反馈与交流</a>
   </p>
@@ -21,30 +26,27 @@
 
 用剧小闪看短剧、读小说和漫画，也可以听书。喜欢的作品可以收藏，下次打开时从上次的进度继续。
 
-**版本 1.0.1 · 构建号 101**
+**版本 1.0.2 · 构建号 102**
 
 | 平台 | 系统要求 | 安装形式 |
 | --- | --- | --- |
 | Android | Android 7.0 及以上 | APK 安装包 |
 | Windows | Windows 10 / 11，64 位 x64 | EXE 安装向导 |
+| iOS | iOS / iPadOS 15.0 及以上 | 未签名 IPA，需用户自行签名后安装 |
+| macOS | macOS 12.0 及以上，需要 Metal（Intel / Apple Silicon） | DMG 拖拽安装 |
 
-两端的收藏、预约、观看进度与设置分别保存在当前设备，暂不支持跨设备同步。
+**显示与缩放**：应用沿用系统设置的分辨率、缩放和刷新率，不主动切换到最高档。手机、平板、安卓电视、可安装 APK 的安卓车机和 Windows 电脑均按窗口可用空间排版。调整系统缩放或分屏大小时，首页和目录会重新排列。视频清晰度由播放设置单独控制。
+
+各平台的收藏、预约、观看进度与设置分别保存在当前设备，暂不支持跨设备同步。
 
 **使用说明：仅供学习研究与技术交流，请支持正版，优先通过官方或已获授权的渠道观看。**
 
-## 1.0.1 更新亮点
+## 1.0.2 更新亮点
 
-- **整剧下载、离线观看**：按当前季选择画质，支持整剧／单集暂停、继续、重试，支持整剧删除，缺档时采用该集可下载的最高画质；Android后台任务和Windows最小化下载已接入，清理缓存保留离线视频。
-- **时间管理**：智能／自定义休息与睡眠提醒，滚轮设置，只提醒不强制打断；兼容小窗和应用遥控中的投屏计时。
-- **流量提示与弱网兜底**：非WiFi仅顶部提醒，Android可选弱WiFi时使用移动网络，默认关闭，并非双网带宽叠加。
-- **播放与选集**：优化线路选择、下一集预取和完播续集；收藏胶囊悬浮，倍速整块弹性展开、快速收起，默认播放音量115%。
-- **搜索与新剧**：结果按视口自动补页，兼容合集与预约；近期新剧涵盖近七日，修复各已有角标入口的“今日上新”。
-- **预约与追剧**：修复旧预约上线状态和历史删除联动，顶部标题、页签与筛选固定，仅三列内容滚动；上线横幅提供“立即观看”并在五秒后消失，预约页签更简洁。
-- **资料与连载**：联网刷新剧名、封面及集数，多页面统一显示“更新至N集／全N集”，保留观看进度。
-- **交互细节**：统一按钮样式和滚动回弹效果，长按底部导航只放大一次；Windows 移除悬停文字提示。
-- **更新与公告**：七个镜像节点并发竞速，自动使用最快有效响应，失败节点自动跳过。
-
-完整改动和安装包请查看对应的 [1.0.1 Release](https://github.com/ningyou8023/juxiaoshan/releases/tag/v1.0.1)，以实际发布的附件为准。
+- **从短剧到书目**：新增小说、漫画与听书频道，支持综合搜索、统一历史、下载管理与续读续听。
+- **阅读与听书**：小说自定义背景与翻页，漫画沉浸阅读和自动滚动，听书在线选声、字幕跟随与悬浮控制。
+- **桌面与苹果平台**：Windows 恢复按屏幕自适配的宽屏启动，新增应用图标切换；iOS 适配移动导航与安全区，macOS 提供桌面侧栏和白底圆角图标。
+- **播放器截图与实况**：四端均可保存无弹幕、无控件的原画 PNG；Android 和 iOS 还可在播放时保存实况照片。
 
 ## 好故事，找起来更轻松
 
@@ -59,6 +61,7 @@
 | 一滑换集 | 上下滑动切换前后集，最后一集提前准备下一季或另一部好剧，自动接播不弹提示；待上线下一季的预约入口只在本季最后一集显示。 |
 | 选集清楚 | 分季浏览、百集分段，正在观看的集数清晰标记，长篇故事也好找。 |
 | 播放随心 | 横向画面可全屏观看，横屏左侧调亮度、右侧调系统音量，两侧均可锁定；倍速从按钮中央弹出玻璃菜单，自动换集也保留已打开的设置。 |
+| 截图与实况 | 点播放器的「截图」保存当前视频帧，不包含弹幕、控件或播放器留白；Android、iOS 播放时可点「实况」保存实况照片，Windows、macOS 仅显示截图入口。 |
 | 偏好记得住 | 选好的倍速与画质会保存，换剧和再次打开时继续沿用。 |
 | 整剧下载与离线观看 | 详情与在线正片播放页可选择真实画质，下载当前目录／当前季；在“我的 → 我的下载”按整剧或单集暂停、继续、重试，支持整剧删除和离线观看。Android支持下载通知，Windows最小化继续；清理缓存保留下载视频，未下载分集不自动跳过。 |
 | 弹幕有陪伴 | 文字与表情图片一起滚动，可调透明度、速度、行数与字号，支持屏蔽词，清屏时同步隐藏弹幕。 |
@@ -106,6 +109,16 @@ Windows版提供独立的 **EXE 安装包**。从开始菜单或桌面快捷方�
 
 Windows 的画面亮度只影响当前播放画面，音量只影响剧小闪。DLNA 电视投屏、Android 媒体通知和系统画中画目前为 Android 功能；Windows 暂未接入系统媒体卡片、托盘与桌面小窗。
 
+## iOS，在 iPhone 和 iPad 上使用
+
+提供短剧、小说、漫画和听书入口，界面随手机或平板的可用空间排版。支持手机跟手右滑返回、截图和实况照片保存；首次保存到照片时按系统提示授权。Android 专属的投屏、媒体通知等功能不视为 iOS 功能。
+
+**iOS 安装说明：**提供的是未签名 IPA，下载后需用户自行使用适用的 Apple 签名证书和描述文件签名，再安装到设备。这不是 App Store 或 TestFlight 安装包。
+
+## macOS，在 Mac 上使用
+
+支持 Intel 和 Apple Silicon，采用桌面侧栏与自适应内容区，保留视频截图，不显示实况入口。打开 DMG 后，把剧小闪拖入「应用程序」并从那里打开。拖拽安装不自动创建桌面快捷方式，可在 Finder 为 App 制作替身，或将 App 拖到 Dock。
+
 ## 界面预览
 
 ### Android
@@ -137,18 +150,16 @@ Windows 的画面亮度只影响当前播放画面，音量只影响剧小闪。
 
 ## 下载与更新
 
-前往 [Releases](https://github.com/ningyou8023/juxiaoshan/releases/latest)，按设备选择对应安装包，以该版本提供的附件为准。
+选择对应平台的安装包。若镜像下载失败，可前往 [GitHub Release](https://github.com/ningyou8023/juxiaoshan/releases/tag/v1.0.2) 直接下载。
 
 | 平台 | 安装包 | 安装方式 |
 | --- | --- | --- |
-| Android | `剧小闪-1.0.1.apk` | 下载后在手机上覆盖安装，保留本机记录。 |
-| Windows | `剧小闪-Windows-1.0.1-Setup-x64.exe` | 先退出应用，再运行安装向导覆盖升级；按提示允许管理员权限，默认创建桌面快捷方式并在完成后启动，可自行取消。 |
+| Android | [APK](https://gh-proxy.org/https://github.com/ningyou8023/juxiaoshan/releases/download/v1.0.2/juxiaoshan-1.0.2.apk) | 打开安装包安装；升级时直接覆盖，无需卸载。 |
+| Windows | [EXE（x64）](https://gh-proxy.org/https://github.com/ningyou8023/juxiaoshan/releases/download/v1.0.2/juxiaoshan-Windows-1.0.2-Setup-x64.exe) | 先退出应用，再运行安装向导。 |
+| iOS | [IPA（未签名）](https://gh-proxy.org/https://github.com/ningyou8023/juxiaoshan/releases/download/v1.0.2/juxiaoshan-iOS-1.0.2.ipa) | 需自行签名后安装。 |
+| macOS | [DMG](https://gh-proxy.org/https://github.com/ningyou8023/juxiaoshan/releases/download/v1.0.2/juxiaoshan-macOS-1.0.2.dmg) | 打开后将 App 拖入「应用程序」。 |
 
-Windows 新安装默认位于 `C:\Program Files\Juxiaoshan`；更新时先退出应用，再运行新安装包，已有全机安装会沿用原目录覆盖，保留本机收藏、预约、进度与设置。请通过安装向导安装完整程序。
-
-应用启动后会检查更新，也可以在 **我的 → 关于小闪 → 检查更新** 中手动查看。发现新版本时，会居中展示更新说明，选择“立即更新”前往下载，或选择“忽略更新”，在接下来的 **24 小时内** 暂停同一更新的自动提醒。满 24 小时后，下次启动应用会再次提示；手动检查仍可随时查看并更新，其他新版本也会正常提醒。
-
-Android 与 Windows 均支持应用公告：链接、彩色文字、字号与加粗，多条公告按顺序居中展示；正文可独立滚动，选择“关闭”结束本次展示，选择“今日不再弹出”可在当天隐藏当前公告。启动时按更新、公告、预约上线提醒的顺序展示，方便逐项查看。
+应用启动时自动检查更新，也可在 **我的 → 关于小闪 → 检查更新** 手动查看。「立即更新」会打开当前平台的下载入口。
 
 **我的 → 清理缓存** 可查看本机存储空间、剧小闪占用及可清理的缓存。一键清理会移除封面缓存和闲置的视频临时文件，下载视频、收藏、预约、观看进度与设置会继续保留。
 
