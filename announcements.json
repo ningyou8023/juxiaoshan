@@ -33,6 +33,11 @@
           "spans": [
             { "text": "加入Telegram 群 不迷路", "url": "https://t.me/+UNXyHtrQtZtjMjc1", "bold": true, "underline": true }
           ]
+        },
+        {
+          "spans": [
+            { "text": "加入QQ反馈群", "url": "https://qm.qq.com/q/is8er0k7Fm", "bold": true, "underline": true }
+          ]
         }
       ]
     },
