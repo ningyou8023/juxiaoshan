@@ -39,7 +39,7 @@
     {
       "id": "usage-notice",
       "revision": "2",
-      "enabled": true,
+      "enabled": false,
       "title": "重要通知",
       "content": [
         {
